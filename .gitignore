@@ -1,5 +1,6 @@
 .env
 .env.*
+!.env.example
 
 __pycache__/
 *.py[cod]
@@ -18,4 +19,3 @@ recordings/
 
 .DS_Store
 Thumbs.db
-
