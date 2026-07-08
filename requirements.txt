@@ -1,0 +1,5 @@
+anthropic
+numpy
+pygame
+pyserial
+scipy
