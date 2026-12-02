@@ -1,21 +1,42 @@
+# ── 비밀 (절대 올리지 않기) ──
 .env
 .env.*
 !.env.example
+*.pem
+*.key
 
-__pycache__/
-*.py[cod]
-*$py.class
-
-.venv/
-venv/
-env/
-
+# ── 실험 데이터·참여자 자료 (GitHub에 안 올림, 따로 보관) ──
 recordings/
-
+*.csv
 *.hwp
 *.hwpx
 *.docx
+*.pptx
 *.pdf
+*.mp4
+*.mov
+*.zip
 
+# ── 파이썬 ──
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+env/
+.ipynb_checkpoints/
+
+# ── 로그 ──
+*.log
+logs/
+
+# ── 개인 설정·편집기·OS ──
+CLAUDE.local.md
+.claude/settings.local.json
+.vscode/*
+!.vscode/extensions.json
+.idea/
+*.swp
 .DS_Store
 Thumbs.db
+desktop.ini
